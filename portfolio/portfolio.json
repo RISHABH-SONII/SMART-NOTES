@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "published": true,
+  "featured": true,
+  "slug": "smart-notes",
+  "title": "Smart Notes",
+  "category": "Mobile App",
+  "description": "An offline-first Flutter note-taking app with SQLite persistence, priority tagging, instant local search, and on-demand AI summaries.",
+  "detailedDescription": "Smart Notes is an offline-first personal note-taking mobile application built with Flutter using Clean Architecture, BLoC/Cubit state management, and GetIt dependency injection. All notes are stored locally on-device in SQLite (SmartNotes.db) for instant access without network dependency. Users can capture notes with titles, descriptions, tags, and three priority levels (High, Medium, Low), browse a paginated feed with pull-to-refresh, star favorites, search across all note fields locally, generate on-demand simulated AI summaries, and switch seamlessly between Dark and Light Material 3 themes.",
+  "platforms": [
+    "Android",
+    "iOS"
+  ],
+  "technologies": [
+    "Flutter",
+    "Dart",
+    "flutter_bloc",
+    "sqflite (SQLite)",
+    "get_it",
+    "equatable",
+    "google_fonts",
+    "uuid"
+  ],
+  "features": [
+    "Offline-first local storage with SQLite (SmartNotes.db)",
+    "Paginated home feed with pull-to-refresh and featured latest note",
+    "Create, edit, and delete notes with tags and High/Medium/Low priorities",
+    "On-demand simulated AI summary generation persisted per note",
+    "Instant local search across titles, descriptions, content, and tags",
+    "Dedicated Favorites view and adaptive Light/Dark Material 3 theme"
+  ],
+  "coverImage": "images/cover.webp",
+  "heroImages": [
+    "images/dashboard-dark.webp",
+    "images/onBoarding.webp"
+  ],
+  "galleryImages": [
+    "images/cover.webp",
+    "images/splash.webp",
+    "images/onBoarding.webp",
+    "images/dashboard-dark.webp",
+    "images/dashboard-light.webp",
+    "images/create-note-dark.webp",
+    "images/create-note-light.webp",
+    "images/note-detail-dark.webp",
+    "images/note-detail-light.webp",
+    "images/ai-summary-dark.webp",
+    "images/ai-summary-light.webp",
+    "images/search-dark.webp",
+    "images/search-light.webp",
+    "images/add-tag-dark.webp",
+    "images/add-tag-light.webp",
+    "images/favorites-dark.webp",
+    "images/favorites-light.webp",
+    "images/facorites-empty-dark.webp",
+    "images/favorites_empty-light.webp",
+    "images/settings-dark.webp",
+    "images/settings-light.webp"
+  ],
+  "displayOrder": 1,
+  "links": {
+    "live": null,
+    "demo": null,
+    "playStore": null,
+    "appStore": null,
+    "github": "https://github.com/RISHABH-SONII/smart_notes"
+  }
+}
