@@ -104,6 +104,14 @@ lib/
 
 ---
 
+## Download APK (Preview & Review)
+
+Want to try Smart Notes on an Android device without building from source? Download the release APK below:
+
+- [**Download Smart Notes APK (Google Drive)**](https://drive.google.com/file/d/15OTDdElqpFbaxnAofZd6mqR41C2lNqP5/view?usp=sharing)
+
+---
+
 ## Architecture Overview
 
 Smart Notes follows a **Clean Architecture** separation of concerns:
