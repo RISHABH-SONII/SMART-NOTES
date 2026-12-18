@@ -57,6 +57,9 @@
     "images/settings-dark.webp",
     "images/settings-light.webp"
   ],
+  "imageDescriptions": {
+    "images/splash.webp": "A clean, minimal splash screen featuring the Smart Notes app icon centered on a crisp white background, creating a simple and focused first impression while the application initializes and prepares its offline-first note-taking experience."
+  },
   "displayOrder": 1,
   "links": {
     "live": null,
